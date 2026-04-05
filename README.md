@@ -81,13 +81,6 @@ Running the pipeline will generate:
   - OOF probabilities
   - test probabilities
 
-## Recommended Submission Order
-
-If you want to try multiple candidates on the leaderboard, this is a reasonable order:
-
-1. `Submission.csv`
-2. `Submission_teacher_ensemble.csv`
-3. `Submission_teacher_student_aggressive.csv`
 
 ## Environment
 
