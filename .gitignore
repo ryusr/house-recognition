@@ -1,0 +1,27 @@
+# Dataset
+train/
+test/
+train.csv
+sample_submission.csv
+
+# Outputs
+artifacts/
+Submission.csv
+Submission_teacher_ensemble.csv
+Submission_teacher_student_conservative.csv
+Submission_teacher_student_aggressive.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
